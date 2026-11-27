@@ -45,7 +45,7 @@ export default function CompanionLanding() {
         <Text variant="eyebrow" color={colors.fog500}>Become a companion</Text>
         <Text variant="display" color={colors.fog50} accessibilityRole="header">Be someone&apos;s crew</Text>
         <Text color={colors.fog300}>
-          Join Sydecrew as a verified companion in Ahmedabad. Choose what you offer, set your hours and your rate, and meet people at
+          Join Sydecrew as a verified companion. Choose what you offer, set your hours and your rate, and meet people at
           approved public venues.
         </Text>
       </View>

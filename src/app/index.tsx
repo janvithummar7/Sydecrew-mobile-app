@@ -44,7 +44,7 @@ export default function Welcome() {
         <Text variant="display" color={colors.fog50}>Good company.</Text>
         <Text variant="display" color={colors.lavender300} style={styles.accent}>Your way.</Text>
         <Text color={colors.fog300} style={{ marginTop: 10 }}>
-          Verified, strictly platonic companions for weddings, events, city days and quiet afternoons in Ahmedabad.
+          Verified, strictly platonic companions for weddings, events, city days and quiet afternoons.
         </Text>
       </View>
       <View style={{ gap: 10 }}>
