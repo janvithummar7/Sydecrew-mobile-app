@@ -162,6 +162,7 @@
       ],
       "expo-status-bar",
       "expo-web-browser",
+      "./plugins/withCmakeObjectPathMax",
       [
         "@sentry/react-native",
         {
